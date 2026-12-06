@@ -1,0 +1,12 @@
+{
+ "activeStorms": [
+  {
+   "id": "al142026",
+   "name": "Oscar",
+   "classification": "HU",
+   "intensity": "85",
+   "latitude": "24.1N",
+   "longitude": "76.2W"
+  }
+ ]
+}

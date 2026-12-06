@@ -1,0 +1,15 @@
+{
+ "result": {
+  "geographies": {
+   "Counties": [
+    {
+     "GEOID": "40109",
+     "NAME": "Oklahoma County",
+     "STATE": "40",
+     "COUNTY": "109",
+     "BASENAME": "Oklahoma"
+    }
+   ]
+  }
+ }
+}

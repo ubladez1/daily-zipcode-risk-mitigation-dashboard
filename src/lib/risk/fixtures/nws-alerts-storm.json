@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.tor1",
+   "properties": {
+    "event": "Tornado Warning",
+    "headline": "Tornado Warning issued December 6 at 2:12PM CST until December 6 at 2:45PM CST by NWS Norman OK",
+    "severity": "Extreme",
+    "urgency": "Immediate",
+    "ends": "2026-12-06T14:45:00-06:00",
+    "instruction": "TAKE COVER NOW! Move to a basement or an interior room on the lowest floor of a sturdy building."
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.svr1",
+   "properties": {
+    "event": "Severe Thunderstorm Watch",
+    "headline": "Severe Thunderstorm Watch issued December 6 at 11:05AM CST until December 6 at 7:00PM CST by NWS Norman OK",
+    "severity": "Severe",
+    "urgency": "Expected",
+    "ends": null,
+    "instruction": null,
+    "description": "The National Weather Service has issued Severe Thunderstorm Watch 612 in effect until 7 PM CST."
+   }
+  }
+ ]
+}

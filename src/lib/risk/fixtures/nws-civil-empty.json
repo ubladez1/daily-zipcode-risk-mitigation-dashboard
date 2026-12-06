@@ -1,0 +1,20 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "id": "far",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.0,
+     26.0
+    ]
+   },
+   "properties": {
+    "event": "Civil Emergency Message",
+    "headline": "Far away civil message",
+    "areaDesc": "Miami-Dade"
+   }
+  }
+ ]
+}

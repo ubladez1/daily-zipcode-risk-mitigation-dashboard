@@ -1,0 +1,25 @@
+[
+ {
+  "volcano_name": "Kilauea",
+  "vnum": "332010",
+  "color_code": "ORANGE",
+  "alert_level": "WATCH",
+  "obs_abbr": "hvo",
+  "sent_utc": "2026-12-05 18:00:00",
+  "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/1"
+ },
+ {
+  "volcano_name": "Kilauea",
+  "vnum": "332010",
+  "color_code": "ORANGE",
+  "alert_level": "WATCH",
+  "obs_abbr": "hvo"
+ },
+ {
+  "volcano_name": "Great Sitkin",
+  "vnum": "311120",
+  "color_code": "YELLOW",
+  "alert_level": "ADVISORY",
+  "obs_abbr": "avo"
+ }
+]

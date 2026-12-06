@@ -1,0 +1,24 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "IncidentName": "Lake Fire",
+    "IncidentSize": 1200,
+    "POOState": "US-OK",
+    "InitialLatitude": 34.9,
+    "InitialLongitude": -98.4,
+    "PercentContained": 40
+   }
+  },
+  {
+   "attributes": {
+    "IncidentName": "No Coords",
+    "IncidentSize": 90,
+    "POOState": "US-OK",
+    "InitialLatitude": null,
+    "InitialLongitude": null,
+    "PercentContained": 0
+   }
+  }
+ ]
+}

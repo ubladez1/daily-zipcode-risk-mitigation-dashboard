@@ -1,0 +1,42 @@
+{
+ "events": [
+  {
+   "id": "EONET_1",
+   "title": "Wildfire - Kay County, Oklahoma",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-05T00:00:00Z",
+     "coordinates": [
+      -97.1,
+      36.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EONET_2",
+   "title": "Kilauea Volcano, Hawaii",
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-01T00:00:00Z",
+     "coordinates": [
+      -155.3,
+      19.4
+     ]
+    }
+   ]
+  }
+ ]
+}

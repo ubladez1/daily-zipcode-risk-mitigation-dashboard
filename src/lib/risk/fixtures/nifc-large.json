@@ -1,0 +1,13 @@
+{
+ "features": [
+  {
+   "attributes": {
+    "IncidentName": "Big Pine",
+    "IncidentSize": 54000,
+    "POOState": "US-CA",
+    "POOCounty": "Inyo",
+    "PercentContained": 20
+   }
+  }
+ ]
+}

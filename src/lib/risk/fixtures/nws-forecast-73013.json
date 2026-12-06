@@ -1,0 +1,132 @@
+{
+ "properties": {
+  "periods": [
+   {
+    "number": 1,
+    "name": "This Afternoon",
+    "startTime": "2026-12-06T14:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 71,
+    "windSpeed": "15 to 25 mph",
+    "shortForecast": "Severe Thunderstorms"
+   },
+   {
+    "number": 2,
+    "name": "Tonight",
+    "startTime": "2026-12-06T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 44,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   },
+   {
+    "number": 3,
+    "name": "Monday",
+    "startTime": "2026-12-07T06:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 58,
+    "windSpeed": "10 mph",
+    "shortForecast": "Chance Showers And Thunderstorms"
+   },
+   {
+    "number": 4,
+    "name": "Monday Night",
+    "startTime": "2026-12-07T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 35,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   },
+   {
+    "number": 5,
+    "name": "Tuesday",
+    "startTime": "2026-12-08T06:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 49,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Sunny"
+   },
+   {
+    "number": 6,
+    "name": "Tuesday Night",
+    "startTime": "2026-12-08T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 30,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   },
+   {
+    "number": 7,
+    "name": "Wednesday",
+    "startTime": "2026-12-09T06:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 52,
+    "windSpeed": "10 mph",
+    "shortForecast": "Sunny"
+   },
+   {
+    "number": 8,
+    "name": "Wednesday Night",
+    "startTime": "2026-12-09T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 31,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   },
+   {
+    "number": 9,
+    "name": "Thursday",
+    "startTime": "2026-12-10T06:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 47,
+    "windSpeed": "10 mph",
+    "shortForecast": "Partly Sunny"
+   },
+   {
+    "number": 10,
+    "name": "Thursday Night",
+    "startTime": "2026-12-10T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 24,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   },
+   {
+    "number": 11,
+    "name": "Friday",
+    "startTime": "2026-12-11T06:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 33,
+    "windSpeed": "10 mph",
+    "shortForecast": "Light Snow Likely"
+   },
+   {
+    "number": 12,
+    "name": "Friday Night",
+    "startTime": "2026-12-11T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 12,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   },
+   {
+    "number": 13,
+    "name": "Saturday",
+    "startTime": "2026-12-12T06:00:00-06:00",
+    "isDaytime": true,
+    "temperature": 44,
+    "windSpeed": "10 mph",
+    "shortForecast": "Sunny"
+   },
+   {
+    "number": 14,
+    "name": "Saturday Night",
+    "startTime": "2026-12-12T18:00:00-06:00",
+    "isDaytime": false,
+    "temperature": 28,
+    "windSpeed": "10 mph",
+    "shortForecast": "Mostly Clear"
+   }
+  ]
+ }
+}

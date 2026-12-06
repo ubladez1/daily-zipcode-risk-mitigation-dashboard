@@ -1,0 +1,6 @@
+{
+ "properties": {
+  "forecast": "https://api.weather.gov/gridpoints/OUN/97,99/forecast",
+  "county": "https://api.weather.gov/zones/county/OKC109"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "features": [
+  {
+   "id": "us7000abcd",
+   "properties": {
+    "title": "M 6.8 - 120 km S of Kokopo, Papua New Guinea",
+    "place": "120 km S of Kokopo, Papua New Guinea",
+    "time": 1796400000000,
+    "mag": 6.8,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000abcd"
+   },
+   "geometry": {
+    "coordinates": [
+     152.2,
+     -5.4,
+     30
+    ]
+   }
+  }
+ ]
+}

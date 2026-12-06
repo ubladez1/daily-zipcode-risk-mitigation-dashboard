@@ -1,0 +1,25 @@
+{
+ "DisasterDeclarationsSummaries": [
+  {
+   "disasterNumber": 4801,
+   "declarationTitle": "SEVERE STORMS, STRAIGHT-LINE WINDS, AND TORNADOES",
+   "declarationDate": "2026-06-02T00:00:00.000Z",
+   "incidentType": "Severe Storm",
+   "designatedArea": "Oklahoma (County)"
+  },
+  {
+   "disasterNumber": 4801,
+   "declarationTitle": "SEVERE STORMS, STRAIGHT-LINE WINDS, AND TORNADOES",
+   "declarationDate": "2026-06-02T00:00:00.000Z",
+   "incidentType": "Severe Storm",
+   "designatedArea": "Oklahoma (County)"
+  },
+  {
+   "disasterNumber": 4790,
+   "declarationTitle": "SEVERE STORMS AND FLOODING",
+   "declarationDate": "2026-04-10T00:00:00.000Z",
+   "incidentType": "Flood",
+   "designatedArea": "Statewide"
+  }
+ ]
+}

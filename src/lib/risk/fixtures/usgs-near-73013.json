@@ -1,0 +1,28 @@
+{
+ "features": [
+  {
+   "properties": {
+    "mag": 3.2,
+    "place": "8 km NE of Guthrie, Oklahoma",
+    "time": 1796500000000
+   },
+   "geometry": {
+    "coordinates": [
+     -97.36,
+     35.92,
+     5.1
+    ]
+   }
+  },
+  {
+   "properties": {
+    "mag": null,
+    "place": "bad row",
+    "time": 0
+   },
+   "geometry": {
+    "coordinates": []
+   }
+  }
+ ]
+}

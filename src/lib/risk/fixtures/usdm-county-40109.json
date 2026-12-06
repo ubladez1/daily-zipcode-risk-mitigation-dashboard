@@ -1,0 +1,32 @@
+[
+ {
+  "mapDate": "2026-11-24T00:00:00",
+  "fips": "40109",
+  "county": "Oklahoma County",
+  "state": "OK",
+  "none": 20.0,
+  "d0": 80.0,
+  "d1": 60.0,
+  "d2": 30.0,
+  "d3": 5.0,
+  "d4": 0.0,
+  "validStart": "2026-11-24T00:00:00",
+  "validEnd": "2026-11-30T23:59:59",
+  "statisticFormatID": 1
+ },
+ {
+  "mapDate": "2026-12-01T00:00:00",
+  "fips": "40109",
+  "county": "Oklahoma County",
+  "state": "OK",
+  "none": 10.0,
+  "d0": 90.0,
+  "d1": 70.0,
+  "d2": 45.5,
+  "d3": 12.0,
+  "d4": 0.0,
+  "validStart": "2026-12-01T00:00:00",
+  "validEnd": "2026-12-07T23:59:59",
+  "statisticFormatID": 1
+ }
+]
