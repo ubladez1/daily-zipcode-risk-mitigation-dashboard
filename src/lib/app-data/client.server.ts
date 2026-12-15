@@ -278,7 +278,10 @@ function tokenIdentityKey(token: string): string {
             .digest("base64url");
         }
       }
-    } catch {}
+    } catch {
+      // Opaque tokens and non-JSON payloads are not gate JWTs. Fall through
+      // and hash the raw token so failure memoization still has a stable key.
+    }
   }
   return createHash("sha256").update(token).digest("base64url");
 }

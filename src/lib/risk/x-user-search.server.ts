@@ -38,11 +38,20 @@ function remember(key: string, value: XScan): XScan {
 async function visitorAccessToken(): Promise<string | null> {
   const { auth } = await import("@/lib/auth/server");
   const req = getRequest();
+  let accounts: { id: string; providerId: string }[] = [];
+  try {
+    accounts = await auth.api.listUserAccounts({ headers: req.headers });
+  } catch {
+    return null;
+  }
   for (const providerId of X_PROVIDERS) {
+    const account = accounts.find((row) => row.providerId === providerId);
+    if (!account) continue;
     try {
+      // 1.7 keys this on the Better Auth account row id, not the provider id.
       const tokens = await auth.api.getAccessToken({
         headers: req.headers,
-        body: { providerId },
+        body: { accountId: account.id },
       });
       if (tokens?.accessToken) return tokens.accessToken;
     } catch {
