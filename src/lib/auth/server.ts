@@ -162,6 +162,9 @@ const grokOAuthPlugin = authConfigured
         tokenUrl: grokTokenUrl,
         userInfoUrl: grokUserInfoUrl,
         scopes: ["openid", "profile", "email"],
+        // 1.7 turns PKCE on unless this is set. The broker client this app
+        // already uses was called without a code challenge.
+        pkce: false,
         // `prompt: "login"` forces the broker to re-authenticate against the
         // upstream on every sign-in instead of silently reusing an existing
         // broker session. Combined with the broker sending Google
@@ -171,6 +174,30 @@ const grokOAuthPlugin = authConfigured
       })),
     })
   : null;
+
+// 1.7 moved generic-OAuth callbacks from `/oauth2/callback/:id` to
+// `/callback/:id`. The broker still only allows the old redirect URI, so put
+// that path back on each provider. The auth route rewrites the inbound request
+// onto the new handler.
+const legacyOAuthCallbackPaths = {
+  id: "legacy-oauth-callback-path",
+  init(ctx: { socialProviders?: Array<{ id: string; callbackPath?: string }> }) {
+    const providers = ctx.socialProviders;
+    if (!providers?.length) return;
+    return {
+      context: {
+        socialProviders: providers.map((provider) =>
+          provider.callbackPath
+            ? provider
+            : {
+                ...provider,
+                callbackPath: `/oauth2/callback/${provider.id}`,
+              },
+        ),
+      },
+    };
+  },
+};
 
 export const auth = betterAuth({
   baseURL,
@@ -236,7 +263,7 @@ export const auth = betterAuth({
 
     // One genericOAuth provider per upstream (when auth is on), all federating
     // to the broker with the SAME client and differing only by the `idp` hint.
-    ...(grokOAuthPlugin ? [grokOAuthPlugin] : []),
+    ...(grokOAuthPlugin ? [grokOAuthPlugin, legacyOAuthCallbackPaths] : []),
 
     // Accept `Authorization: Bearer <session-token>` as an alternative to the
     // cookie. Needed for the LIVE PREVIEW: the app runs in an embedded iframe

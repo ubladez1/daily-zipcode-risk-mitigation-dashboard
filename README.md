@@ -1,6 +1,12 @@
+[![CI](https://github.com/ubladez1/daily-zipcode-risk-mitigation-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/ubladez1/daily-zipcode-risk-mitigation-dashboard/actions/workflows/ci.yml)
+
 # Vigil: daily ZIP-code risk dashboard
 
 Vigil gives any U.S. ZIP code a daily risk score across 43 hazards, using free public feeds: NWS, SPC, USGS, NIFC, FEMA, the U.S. Drought Monitor, NOAA NHC/SWPC, tsunami.gov, CISA, NASA EONET, GDACS, CDC and Open-Meteo. Each hazard also gets mitigation steps.
+
+![Vigil home with the world monitor](docs/vigil-home.png)
+
+![Miami Beach daily score for ZIP 33139](docs/vigil-score.png)
 
 Not an official warning product. If NWS or local officials issue an order, follow it, not this dashboard.
 

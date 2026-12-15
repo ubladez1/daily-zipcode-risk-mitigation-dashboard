@@ -10,6 +10,19 @@
  *
  * Neither applier descends into subdirectories, so `migrations/auth/*.sql` is
  * out of scope for both until it is copied up.
+ *
+ * Two files share the name `0001_auth.sql`. They are one schema, not two
+ * migrations, and neither copy is removed:
+ *   - `migrations/auth/0001_auth.sql` is canonical. It is the Better Auth
+ *     schema source and is never applied from that directory.
+ *   - `migrations/0001_auth.sql` is the applied copy. Appliers only read
+ *     top-level `migrations/*.sql`, and `_migrations` records the basename
+ *     `0001_auth.sql`. Existing databases already have that row, so the file
+ *     must keep this name and these statements. Deleting it would leave fresh
+ *     databases without the auth tables while existing ones keep them.
+ *     Deleting the source would drop the template the auth setup copies from.
+ * The two files stay byte-identical (see migration-plan.test.mjs). `0002_*`
+ * still runs after `0001_auth.sql`.
  */
 
 /**

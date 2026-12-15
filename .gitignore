@@ -7,8 +7,10 @@ dist/
 build/
 coverage/
 screenshots/
-.grok/preview.log
-.grok/status
+# Local agent notes and preview state. app-env.json stays tracked: dev,
+# build, and the auth-off test read VITE_AUTH_ENABLED from it.
+.grok/*
+!.grok/app-env.json
 *.log
 .env
 .env.*
